@@ -1,8 +1,8 @@
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 
-from app.api.routes import router
-from app.config import get_settings
+from app.api.router import api_router
+from app.core.config import get_settings
 
 app = FastAPI(title="RAG Backend")
 app.add_middleware(
@@ -11,4 +11,4 @@ app.add_middleware(
     allow_methods=["GET", "POST"],
     allow_headers=["Content-Type"],
 )
-app.include_router(router)
+app.include_router(api_router)

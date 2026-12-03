@@ -5,22 +5,16 @@ from typing import Annotated
 
 from fastapi import APIRouter, Depends, HTTPException, UploadFile
 
-from app.deps import get_ingest_service, get_query_service
-from app.schemas import IngestResponse, QueryRequest, QueryResponse
+from app.api.deps import get_ingest_service
+from app.schemas.documents import IngestResponse
 from app.services.ingestion import IngestionService
-from app.services.query import QueryService
 
 MAX_UPLOAD_BYTES = 10 * 1024 * 1024
 
-router = APIRouter()
+router = APIRouter(tags=["documents"])
 
 
-@router.get("/health")
-def health() -> dict[str, str]:
-    return {"status": "ok"}
-
-
-# plain `def`: the clients block, so FastAPI runs these in a threadpool
+# plain `def`: the clients block, so FastAPI runs this in a threadpool
 @router.post("/ingest")
 def ingest(
     file: UploadFile,
@@ -37,11 +31,3 @@ def ingest(
         except ValueError as error:
             raise HTTPException(400, str(error)) from error
     return IngestResponse(filename=filename, chunks=chunks)
-
-
-@router.post("/query")
-def query(
-    request: QueryRequest,
-    service: Annotated[QueryService, Depends(get_query_service)],
-) -> QueryResponse:
-    return service.ask(request.question, request.k)

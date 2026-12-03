@@ -17,7 +17,7 @@ class Settings(BaseSettings):
     chat_model: str = "gpt-4o-mini"
     chunk_size: int = 1000
     chunk_overlap: int = 200
-    cors_origins: list[str] = ["http://localhost:3000", "http://localhost:5173"]
+    cors_origins: list[str] = ["*"]  # open for now; list real origins before deploying
 
 
 @lru_cache

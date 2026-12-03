@@ -1,30 +1,16 @@
+from dataclasses import dataclass
 from pathlib import Path
 
-from langchain_core.documents import Document
 from langchain_core.vectorstores import VectorStore
 from langchain_text_splitters import TextSplitter
-from pypdf import PdfReader
+
+from app.services.loaders import LOADERS
 
 
-def _load_pdf(path: str) -> list[Document]:
-    return [
-        Document(page_content=page.extract_text(), metadata={"page": number})
-        for number, page in enumerate(PdfReader(path).pages)
-    ]
-
-
-def _load_text(path: str) -> list[Document]:
-    return [Document(page_content=Path(path).read_text(encoding="utf-8"))]
-
-
-# add a file type by adding an entry here
-LOADERS = {".pdf": _load_pdf, ".txt": _load_text, ".md": _load_text}
-
-
+@dataclass
 class IngestionService:
-    def __init__(self, vector_store: VectorStore, splitter: TextSplitter):
-        self.vector_store = vector_store
-        self.splitter = splitter
+    vector_store: VectorStore
+    splitter: TextSplitter
 
     def ingest(self, path: str, filename: str) -> int:
         """Load, split and store one file. Raises ValueError if it can't be used."""

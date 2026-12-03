@@ -1,0 +1,316 @@
+[
+ {
+  "question": "Who founded Brightleaf Robotics?",
+  "expected": "Mira Solberg and Tomas Quell",
+  "evidence": [
+   "founded in March 2018 by Mira Solberg"
+  ],
+  "facts": [
+   "solberg",
+   "quell"
+  ]
+ },
+ {
+  "question": "How many employees did the company have at the end of 2025?",
+  "expected": "142",
+  "evidence": [
+   "had 142 employees"
+  ],
+  "facts": [
+   "142"
+  ]
+ },
+ {
+  "question": "Who is the Head of Operations?",
+  "expected": "Anika Brandt",
+  "evidence": [
+   "Anika Brandt Head of Operations"
+  ],
+  "facts": [
+   "brandt"
+  ]
+ },
+ {
+  "question": "How much does the Sprout S2 cost and how long does its battery last?",
+  "expected": "3,900 euros and 14 hours",
+  "evidence": [
+   "3,900 14 hours"
+  ],
+  "facts": [
+   "3900",
+   "14"
+  ]
+ },
+ {
+  "question": "Which product has the shortest battery life?",
+  "expected": "Pollen P1, 6 hours",
+  "evidence": [
+   "7,200 6 hours"
+  ],
+  "facts": [
+   "pollen"
+  ]
+ },
+ {
+  "question": "What is the price of the strawberry picking robot?",
+  "expected": "21,500 euros",
+  "evidence": [
+   "Strawberry picking 21,500"
+  ],
+  "facts": [
+   "21500"
+  ]
+ },
+ {
+  "question": "How long does the Sprout S2 take to charge fully?",
+  "expected": "95 minutes",
+  "evidence": [
+   "charges fully in 95 minutes"
+  ],
+  "facts": [
+   "95"
+  ]
+ },
+ {
+  "question": "When should the pollination robot be run?",
+  "expected": "Between 09:00 and 13:00",
+  "evidence": [
+   "between 09:00 and 13:00"
+  ],
+  "facts": [
+   "09:00",
+   "13:00"
+  ]
+ },
+ {
+  "question": "How fast does the Harvest H1 pick strawberries?",
+  "expected": "One every 8 seconds",
+  "evidence": [
+   "one strawberry every 8 seconds"
+  ],
+  "facts": [
+   "8"
+  ]
+ },
+ {
+  "question": "What does the Care Plus plan cost and what warranty does it give?",
+  "expected": "390 euros per robot per year, 4 year warranty",
+  "evidence": [
+   "costs 390 euros per robot per year"
+  ],
+  "facts": [
+   "390",
+   "4"
+  ]
+ },
+ {
+  "question": "How long are batteries covered?",
+  "expected": "1 year or 600 charge cycles, whichever comes first",
+  "evidence": [
+   "600 charge cycles"
+  ],
+  "facts": [
+   "600"
+  ]
+ },
+ {
+  "question": "When is customer support available?",
+  "expected": "Monday to Friday, 07:00 to 19:00 CET",
+  "evidence": [
+   "07:00 to 19:00"
+  ],
+  "facts": [
+   "07:00",
+   "19:00"
+  ]
+ },
+ {
+  "question": "How many days per week can employees work remotely?",
+  "expected": "Up to 3",
+  "evidence": [
+   "remotely up to 3"
+  ],
+  "facts": [
+   "3"
+  ]
+ },
+ {
+  "question": "How long is parental leave?",
+  "expected": "20 weeks fully paid",
+  "evidence": [
+   "20 weeks fully paid"
+  ],
+  "facts": [
+   "20"
+  ]
+ },
+ {
+  "question": "How many unused annual leave days can be carried over, and when do they expire?",
+  "expected": "5 days, expiring 31 March",
+  "evidence": [
+   "Up to 5 unused annual leave days",
+   "expire on 31 March"
+  ],
+  "facts": [
+   "5",
+   "31 march"
+  ]
+ },
+ {
+  "question": "What is the yearly learning budget per employee?",
+  "expected": "1,200 euros",
+  "evidence": [
+   "learning budget of 1,200 euros"
+  ],
+  "facts": [
+   "1200"
+  ]
+ },
+ {
+  "question": "Can I take a flight for a 4 hour journey?",
+  "expected": "No, train is required for journeys under 6 hours",
+  "evidence": [
+   "journeys under 6 hours"
+  ],
+  "facts": [
+   "6"
+  ]
+ },
+ {
+  "question": "What is the nightly hotel limit when travelling?",
+  "expected": "160 euros",
+  "evidence": [
+   "160 euros per night"
+  ],
+  "facts": [
+   "160"
+  ]
+ },
+ {
+  "question": "What is the minimum password length?",
+  "expected": "14 characters",
+  "evidence": [
+   "at least 14 characters"
+  ],
+  "facts": [
+   "14"
+  ]
+ },
+ {
+  "question": "How quickly must a lost laptop be reported?",
+  "expected": "Within 1 hour",
+  "evidence": [
+   "within 1 hour at security"
+  ],
+  "facts": [
+   "1 hour"
+  ]
+ },
+ {
+  "question": "How long are customer greenhouse images kept?",
+  "expected": "18 months",
+  "evidence": [
+   "kept for 18 months"
+  ],
+  "facts": [
+   "18"
+  ]
+ },
+ {
+  "question": "How long is the probation period?",
+  "expected": "6 months",
+  "evidence": [
+   "probation period is 6 months"
+  ],
+  "facts": [
+   "6"
+  ]
+ },
+ {
+  "question": "When do performance reviews happen?",
+  "expected": "April and October",
+  "evidence": [
+   "in April and October"
+  ],
+  "facts": [
+   "april",
+   "october"
+  ]
+ },
+ {
+  "question": "What is the coffee machine in Veldhaven called?",
+  "expected": "Hector",
+  "evidence": [
+   "is named Hector"
+  ],
+  "facts": [
+   "hector"
+  ]
+ },
+ {
+  "question": "What discount do non-profit growers get?",
+  "expected": "15 percent on hardware, not on Care Plus",
+  "evidence": [
+   "15 percent discount on hardware"
+  ],
+  "facts": [
+   "15"
+  ]
+ },
+ {
+  "question": "How long does delivery of the Harvest H1 take?",
+  "expected": "10 weeks",
+  "evidence": [
+   "10 weeks for the Harvest H1"
+  ],
+  "facts": [
+   "10"
+  ]
+ },
+ {
+  "question": "What fee applies when returning a used robot?",
+  "expected": "A 20 percent restocking fee",
+  "evidence": [
+   "20 percent restocking fee"
+  ],
+  "facts": [
+   "20"
+  ]
+ },
+ {
+  "question": "What is the CEO's salary?",
+  "expected": null,
+  "evidence": [],
+  "facts": []
+ },
+ {
+  "question": "What is the company's share price?",
+  "expected": null,
+  "evidence": [],
+  "facts": []
+ },
+ {
+  "question": "Does Brightleaf offer a dental plan?",
+  "expected": null,
+  "evidence": [],
+  "facts": []
+ },
+ {
+  "question": "How much does the Sprout S3 cost?",
+  "expected": null,
+  "evidence": [],
+  "facts": []
+ },
+ {
+  "question": "Who is the Chief Financial Officer?",
+  "expected": null,
+  "evidence": [],
+  "facts": []
+ },
+ {
+  "question": "What is the office wifi password?",
+  "expected": null,
+  "evidence": [],
+  "facts": []
+ }
+]

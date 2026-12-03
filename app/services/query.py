@@ -1,9 +1,12 @@
+from dataclasses import dataclass, field
+
 from langchain_core.language_models import BaseChatModel
 from langchain_core.output_parsers import StrOutputParser
 from langchain_core.prompts import ChatPromptTemplate
+from langchain_core.runnables import Runnable
 from langchain_core.vectorstores import VectorStore
 
-from app.schemas import QueryResponse, Source
+from app.schemas.query import QueryResponse, Source
 
 PROMPT = ChatPromptTemplate.from_messages(
     [
@@ -18,10 +21,14 @@ PROMPT = ChatPromptTemplate.from_messages(
 )
 
 
+@dataclass
 class QueryService:
-    def __init__(self, vector_store: VectorStore, llm: BaseChatModel):
-        self.vector_store = vector_store
-        self.chain = PROMPT | llm | StrOutputParser()
+    vector_store: VectorStore
+    llm: BaseChatModel
+    chain: Runnable = field(init=False)
+
+    def __post_init__(self):
+        self.chain = PROMPT | self.llm | StrOutputParser()
 
     def ask(self, question: str, k: int) -> QueryResponse:
         documents = self.vector_store.similarity_search(question, k=k)

@@ -1,0 +1,529 @@
+chunk_size,k,question,expected,answer,context_chars,facts_match,abstained,correct,faithfulness,relevance
+200,1,Who founded Brightleaf Robotics?,Mira Solberg and Tomas Quell,Brightleaf Robotics was founded by Mira Solberg and Tomas Quell.,120,True,False,True,1.0,1.0
+200,1,How many employees did the company have at the end of 2025?,142,The company had 142 employees at the end of 2025.,191,True,False,True,1.0,1.0
+200,1,Who is the Head of Operations?,Anika Brandt,Anika Brandt is the Head of Operations.,144,True,False,True,1.0,1.0
+200,1,How much does the Sprout S2 cost and how long does its battery last?,"3,900 euros and 14 hours","The Sprout S2 costs 3,900 EUR and its battery lasts 14 hours.",174,True,False,True,1.0,1.0
+200,1,Which product has the shortest battery life?,"Pollen P1, 6 hours",The Sprout S1 has the shortest battery life at 9 hours.,174,False,False,False,0.0,1.0
+200,1,What is the price of the strawberry picking robot?,"21,500 euros",I don't know.,188,False,True,False,0.0,0.0
+200,1,How long does the Sprout S2 take to charge fully?,95 minutes,The Sprout S2 takes 95 minutes to charge fully.,108,True,False,True,1.0,1.0
+200,1,When should the pollination robot be run?,Between 09:00 and 13:00,"The pollination robot should be run between 09:00 and 13:00, when pollen is most viable.",107,True,False,True,1.0,1.0
+200,1,How fast does the Harvest H1 pick strawberries?,One every 8 seconds,The Harvest H1 picks one strawberry every 8 seconds.,188,True,False,True,1.0,1.0
+200,1,What does the Care Plus plan cost and what warranty does it give?,"390 euros per robot per year, 4 year warranty",The Care Plus plan costs 390 and all products carry a 2 year hardware warranty.,116,False,False,False,0.5,0.8
+200,1,How long are batteries covered?,"1 year or 600 charge cycles, whichever comes first","Batteries are covered for 1 year or 600 charge cycles, whichever comes first.",190,True,False,True,1.0,1.0
+200,1,When is customer support available?,"Monday to Friday, 07:00 to 19:00 CET",Customer support is available Monday to Friday from 07:00 to 19:00 Central European Time.,189,True,False,True,1.0,1.0
+200,1,How many days per week can employees work remotely?,Up to 3,I don't know.,123,False,True,False,0.0,0.0
+200,1,How long is parental leave?,20 weeks fully paid,Parental leave is 20 weeks fully paid.,182,True,False,True,1.0,1.0
+200,1,"How many unused annual leave days can be carried over, and when do they expire?","5 days, expiring 31 March","Up to 5 unused annual leave days may be carried into the next year, and they expire on 31.",129,False,False,False,0.75,1.0
+200,1,What is the yearly learning budget per employee?,"1,200 euros","The yearly learning budget per employee is 1,200 euros.",174,True,False,True,1.0,1.0
+200,1,Can I take a flight for a 4 hour journey?,"No, train is required for journeys under 6 hours","No, flights are allowed only for journeys above 6 hours.",198,True,False,True,1.0,1.0
+200,1,What is the nightly hotel limit when travelling?,160 euros,The nightly hotel limit when travelling is 160 euros.,198,True,False,True,1.0,1.0
+200,1,What is the minimum password length?,14 characters,The minimum password length is at least 14 characters.,108,True,False,True,1.0,1.0
+200,1,How quickly must a lost laptop be reported?,Within 1 hour,A lost or stolen device must be reported to the security team within 1 hour.,191,True,False,True,1.0,1.0
+200,1,How long are customer greenhouse images kept?,18 months,Customer greenhouse images are kept for 18 months.,176,True,False,True,1.0,1.0
+200,1,How long is the probation period?,6 months,The probation period is 6 months.,184,True,False,True,1.0,1.0
+200,1,When do performance reviews happen?,April and October,"Performance reviews take place twice a year, in April and October.",184,True,False,True,1.0,1.0
+200,1,What is the coffee machine in Veldhaven called?,Hector,The coffee machine in Veldhaven is called Hector.,130,True,False,True,1.0,1.0
+200,1,What discount do non-profit growers get?,"15 percent on hardware, not on Care Plus",Registered non-profit growers receive a 15 percent discount on hardware.,183,True,False,False,1.0,1.0
+200,1,How long does delivery of the Harvest H1 take?,10 weeks,Delivery of the Harvest H1 takes 10 weeks.,139,True,False,True,1.0,1.0
+200,1,What fee applies when returning a used robot?,A 20 percent restocking fee,A 20 percent restocking fee applies when returning a used robot.,134,True,False,True,1.0,1.0
+200,1,What is the CEO's salary?,,I don't know.,183,,True,True,0.0,1.0
+200,1,What is the company's share price?,,I don't know.,183,,True,True,0.0,0.0
+200,1,Does Brightleaf offer a dental plan?,,I don't know.,130,,True,False,0.0,0.0
+200,1,How much does the Sprout S3 cost?,,I don't know.,108,,True,False,0.0,0.0
+200,1,Who is the Chief Financial Officer?,,I don't know.,144,,True,False,0.0,0.0
+200,1,What is the office wifi password?,,I don't know.,108,,True,True,1.0,1.0
+200,2,Who founded Brightleaf Robotics?,Mira Solberg and Tomas Quell,Brightleaf Robotics was founded by Mira Solberg and Tomas Quell.,294,True,False,True,1.0,1.0
+200,2,How many employees did the company have at the end of 2025?,142,The company had 142 employees at the end of 2025.,365,True,False,True,1.0,1.0
+200,2,Who is the Head of Operations?,Anika Brandt,Anika Brandt is the Head of Operations.,329,True,False,True,1.0,1.0
+200,2,How much does the Sprout S2 cost and how long does its battery last?,"3,900 euros and 14 hours","The Sprout S2 costs 3,900 EUR and its battery lasts 14 hours.",284,True,False,True,1.0,1.0
+200,2,Which product has the shortest battery life?,"Pollen P1, 6 hours",The Sprout S1 has the shortest battery life at 9 hours.,366,False,False,False,0.0,1.0
+200,2,What is the price of the strawberry picking robot?,"21,500 euros",I don't know.,329,False,True,False,0.0,0.0
+200,2,How long does the Sprout S2 take to charge fully?,95 minutes,The Sprout S2 charges fully in 95 minutes.,284,True,False,True,1.0,1.0
+200,2,When should the pollination robot be run?,Between 09:00 and 13:00,"The pollination robot should be run between 09:00 and 13:00, when pollen is most viable.",248,True,False,True,1.0,1.0
+200,2,How fast does the Harvest H1 pick strawberries?,One every 8 seconds,The Harvest H1 picks one strawberry every 8 seconds.,308,True,False,True,1.0,1.0
+200,2,What does the Care Plus plan cost and what warranty does it give?,"390 euros per robot per year, 4 year warranty",The Care Plus plan costs 390 euros per robot per year and provides a 4 year warranty along with a replacement unit within 3 business days.,308,True,False,True,1.0,1.0
+200,2,How long are batteries covered?,"1 year or 600 charge cycles, whichever comes first","Batteries are covered for 1 year or 600 charge cycles, whichever comes first.",308,True,False,True,1.0,1.0
+200,2,When is customer support available?,"Monday to Friday, 07:00 to 19:00 CET",Customer support is available Monday to Friday from 07:00 to 19:00 Central European Time.,307,True,False,True,1.0,1.0
+200,2,How many days per week can employees work remotely?,Up to 3,Employees may work remotely up to 3 days per week.,282,True,False,True,1.0,1.0
+200,2,How long is parental leave?,20 weeks fully paid,Parental leave is 20 weeks fully paid.,341,True,False,True,1.0,1.0
+200,2,"How many unused annual leave days can be carried over, and when do they expire?","5 days, expiring 31 March","Up to 5 unused annual leave days may be carried into the next year, and they expire on 31.",313,False,False,False,0.75,1.0
+200,2,What is the yearly learning budget per employee?,"1,200 euros","The yearly learning budget per employee is 1,200 euros.",305,True,False,True,1.0,1.0
+200,2,Can I take a flight for a 4 hour journey?,"No, train is required for journeys under 6 hours","No, flights are allowed only for journeys above 6 hours.",323,True,False,False,1.0,1.0
+200,2,What is the nightly hotel limit when travelling?,160 euros,The nightly hotel limit when travelling is 160 euros.,329,True,False,True,1.0,1.0
+200,2,What is the minimum password length?,14 characters,The minimum password length is at least 14 characters.,301,True,False,True,1.0,1.0
+200,2,How quickly must a lost laptop be reported?,Within 1 hour,A lost or stolen device must be reported to the security team within 1 hour.,302,True,False,True,1.0,1.0
+200,2,How long are customer greenhouse images kept?,18 months,Customer greenhouse images are kept for 18 months.,317,True,False,True,1.0,1.0
+200,2,How long is the probation period?,6 months,The probation period is 6 months.,356,True,False,True,1.0,1.0
+200,2,When do performance reviews happen?,April and October,"Performance reviews take place twice a year, in April and October.",312,True,False,True,1.0,1.0
+200,2,What is the coffee machine in Veldhaven called?,Hector,The coffee machine in Veldhaven is called Hector.,323,True,False,True,1.0,1.0
+200,2,What discount do non-profit growers get?,"15 percent on hardware, not on Care Plus","Registered non-profit growers receive a 15 percent discount on hardware, but not on Care Plus.",315,True,False,True,1.0,1.0
+200,2,How long does delivery of the Harvest H1 take?,10 weeks,Delivery of the Harvest H1 takes 10 weeks.,329,True,False,True,1.0,1.0
+200,2,What fee applies when returning a used robot?,A 20 percent restocking fee,A 20 percent restocking fee applies when returning a used robot.,326,True,False,True,1.0,1.0
+200,2,What is the CEO's salary?,,I don't know.,329,,True,False,0.0,0.0
+200,2,What is the company's share price?,,I don't know.,357,,True,True,0.0,1.0
+200,2,Does Brightleaf offer a dental plan?,,I don't know.,252,,True,False,0.0,0.0
+200,2,How much does the Sprout S3 cost?,,I don't know.,284,,True,False,0.0,0.0
+200,2,Who is the Chief Financial Officer?,,I don't know.,329,,True,True,0.0,1.0
+200,2,What is the office wifi password?,,I don't know.,301,,True,False,0.0,0.0
+200,4,Who founded Brightleaf Robotics?,Mira Solberg and Tomas Quell,Brightleaf Robotics was founded by Mira Solberg and Tomas Quell.,619,True,False,True,1.0,1.0
+200,4,How many employees did the company have at the end of 2025?,142,The company had 142 employees at the end of 2025.,696,True,False,True,1.0,1.0
+200,4,Who is the Head of Operations?,Anika Brandt,Anika Brandt is the Head of Operations.,635,True,False,True,1.0,1.0
+200,4,How much does the Sprout S2 cost and how long does its battery last?,"3,900 euros and 14 hours","The Sprout S2 costs 3,900 EUR and its battery lasts 14 hours.",626,True,False,True,1.0,1.0
+200,4,Which product has the shortest battery life?,"Pollen P1, 6 hours",The Sprout S1 has the shortest battery life at 9 hours.,666,False,False,False,0.0,1.0
+200,4,What is the price of the strawberry picking robot?,"21,500 euros","The price of the Harvest H1 strawberry picking robot is 21,500 euros.",581,True,False,True,1.0,1.0
+200,4,How long does the Sprout S2 take to charge fully?,95 minutes,The Sprout S2 charges fully in 95 minutes.,626,True,False,True,1.0,1.0
+200,4,When should the pollination robot be run?,Between 09:00 and 13:00,"The pollination robot should be run between 09:00 and 13:00, when pollen is most viable.",475,True,False,True,1.0,1.0
+200,4,How fast does the Harvest H1 pick strawberries?,One every 8 seconds,The Harvest H1 picks one strawberry every 8 seconds.,558,True,False,True,1.0,1.0
+200,4,What does the Care Plus plan cost and what warranty does it give?,"390 euros per robot per year, 4 year warranty",The Care Plus plan costs 390 euros per robot per year and provides a 4 year warranty.,683,True,False,True,1.0,1.0
+200,4,How long are batteries covered?,"1 year or 600 charge cycles, whichever comes first","Batteries are covered for 1 year or 600 charge cycles, whichever comes first.",597,True,False,True,1.0,1.0
+200,4,When is customer support available?,"Monday to Friday, 07:00 to 19:00 CET",Customer support is available Monday to Friday from 07:00 to 19:00 Central European Time.,573,True,False,True,1.0,1.0
+200,4,How many days per week can employees work remotely?,Up to 3,Employees may work remotely up to 3 days per week.,597,True,False,True,1.0,1.0
+200,4,How long is parental leave?,20 weeks fully paid,Parental leave is 20 weeks fully paid.,597,True,False,True,1.0,1.0
+200,4,"How many unused annual leave days can be carried over, and when do they expire?","5 days, expiring 31 March","Up to 5 unused annual leave days may be carried into the next year, and they expire on 31.",597,False,False,False,0.75,1.0
+200,4,What is the yearly learning budget per employee?,"1,200 euros","The yearly learning budget per employee is 1,200 euros.",648,True,False,True,1.0,1.0
+200,4,Can I take a flight for a 4 hour journey?,"No, train is required for journeys under 6 hours","No, flights are allowed only for journeys above 6 hours.",545,True,False,True,1.0,1.0
+200,4,What is the nightly hotel limit when travelling?,160 euros,The nightly hotel limit when travelling is 160 euros.,673,True,False,True,1.0,1.0
+200,4,What is the minimum password length?,14 characters,The minimum password length is 14 characters.,665,True,False,True,1.0,1.0
+200,4,How quickly must a lost laptop be reported?,Within 1 hour,A lost or stolen device must be reported to the security team within 1 hour.,629,True,False,True,1.0,1.0
+200,4,How long are customer greenhouse images kept?,18 months,Customer greenhouse images are kept for 18 months and then deleted.,629,True,False,True,1.0,1.0
+200,4,How long is the probation period?,6 months,The probation period is 6 months.,668,True,False,True,1.0,1.0
+200,4,When do performance reviews happen?,April and October,"Performance reviews take place twice a year, in April and October.",674,True,False,True,1.0,1.0
+200,4,What is the coffee machine in Veldhaven called?,Hector,The coffee machine in Veldhaven is called Hector.,685,True,False,True,1.0,1.0
+200,4,What discount do non-profit growers get?,"15 percent on hardware, not on Care Plus","Registered non-profit growers receive a 15 percent discount on hardware, but not on Care Plus.",628,True,False,True,1.0,1.0
+200,4,How long does delivery of the Harvest H1 take?,10 weeks,Delivery of the Harvest H1 takes 10 weeks.,558,True,False,True,1.0,1.0
+200,4,What fee applies when returning a used robot?,A 20 percent restocking fee,A 20 percent restocking fee applies when returning a used robot.,578,True,False,True,1.0,1.0
+200,4,What is the CEO's salary?,,I don't know.,691,,True,True,0.0,1.0
+200,4,What is the company's share price?,,I don't know.,682,,True,True,1.0,1.0
+200,4,Does Brightleaf offer a dental plan?,,I don't know.,544,,True,True,0.0,1.0
+200,4,How much does the Sprout S3 cost?,,I don't know.,626,,True,True,1.0,1.0
+200,4,Who is the Chief Financial Officer?,,I don't know.,625,,True,True,1.0,1.0
+200,4,What is the office wifi password?,,I don't know.,558,,True,True,0.0,1.0
+200,8,Who founded Brightleaf Robotics?,Mira Solberg and Tomas Quell,Brightleaf Robotics was founded by Mira Solberg and Tomas Quell.,1264,True,False,True,1.0,1.0
+200,8,How many employees did the company have at the end of 2025?,142,The company had 142 employees at the end of 2025.,1241,True,False,True,1.0,1.0
+200,8,Who is the Head of Operations?,Anika Brandt,Anika Brandt is the Head of Operations.,1267,True,False,True,1.0,1.0
+200,8,How much does the Sprout S2 cost and how long does its battery last?,"3,900 euros and 14 hours","The Sprout S2 costs 3,900 EUR and its battery lasts 14 hours.",1246,True,False,True,1.0,1.0
+200,8,Which product has the shortest battery life?,"Pollen P1, 6 hours",The Sprout S1 has the shortest battery life at 9 hours.,1310,False,False,False,0.0,1.0
+200,8,What is the price of the strawberry picking robot?,"21,500 euros","The price of the Harvest H1 strawberry picking robot is 21,500 euros.",1194,True,False,True,1.0,1.0
+200,8,How long does the Sprout S2 take to charge fully?,95 minutes,The Sprout S2 charges fully in 95 minutes.,1230,True,False,True,1.0,1.0
+200,8,When should the pollination robot be run?,Between 09:00 and 13:00,"The pollination robot should be run between 09:00 and 13:00, when pollen is most viable.",1194,True,False,True,1.0,1.0
+200,8,How fast does the Harvest H1 pick strawberries?,One every 8 seconds,The Harvest H1 picks one strawberry every 8 seconds.,1161,True,False,True,1.0,1.0
+200,8,What does the Care Plus plan cost and what warranty does it give?,"390 euros per robot per year, 4 year warranty",The Care Plus plan costs 390 euros per robot per year and provides a 4 year warranty.,1368,True,False,True,1.0,1.0
+200,8,How long are batteries covered?,"1 year or 600 charge cycles, whichever comes first","Batteries are covered for 1 year or 600 charge cycles, whichever comes first.",1176,True,False,True,1.0,1.0
+200,8,When is customer support available?,"Monday to Friday, 07:00 to 19:00 CET",Customer support is available Monday to Friday from 07:00 to 19:00 Central European Time.,1320,True,False,True,1.0,1.0
+200,8,How many days per week can employees work remotely?,Up to 3,Employees may work remotely up to 3 days per week.,1265,True,False,True,1.0,1.0
+200,8,How long is parental leave?,20 weeks fully paid,Parental leave is 20 weeks fully paid.,1213,True,False,True,1.0,1.0
+200,8,"How many unused annual leave days can be carried over, and when do they expire?","5 days, expiring 31 March","Up to 5 unused annual leave days may be carried into the next year, and they expire on 31 March.",1222,True,False,True,1.0,1.0
+200,8,What is the yearly learning budget per employee?,"1,200 euros","The yearly learning budget per employee is 1,200 euros.",1376,True,False,True,1.0,1.0
+200,8,Can I take a flight for a 4 hour journey?,"No, train is required for journeys under 6 hours","No, flights are allowed only for journeys above 6 hours.",1139,True,False,True,1.0,1.0
+200,8,What is the nightly hotel limit when travelling?,160 euros,The nightly hotel limit when travelling is 160 euros.,1256,True,False,True,1.0,1.0
+200,8,What is the minimum password length?,14 characters,The minimum password length is at least 14 characters.,1337,True,False,True,1.0,1.0
+200,8,How quickly must a lost laptop be reported?,Within 1 hour,A lost or stolen device must be reported to the security team within 1 hour.,1266,True,False,True,1.0,1.0
+200,8,How long are customer greenhouse images kept?,18 months,Customer greenhouse images are kept for 18 months and then deleted.,1239,True,False,True,1.0,1.0
+200,8,How long is the probation period?,6 months,The probation period is 6 months.,1224,True,False,True,1.0,1.0
+200,8,When do performance reviews happen?,April and October,"Performance reviews take place twice a year, in April and October.",1266,True,False,True,1.0,1.0
+200,8,What is the coffee machine in Veldhaven called?,Hector,The coffee machine in Veldhaven is called Hector.,1219,True,False,True,1.0,1.0
+200,8,What discount do non-profit growers get?,"15 percent on hardware, not on Care Plus","Registered non-profit growers receive a 15 percent discount on hardware, but not on Care Plus.",1226,True,False,True,1.0,1.0
+200,8,How long does delivery of the Harvest H1 take?,10 weeks,Delivery of the Harvest H1 takes 10 weeks.,1161,True,False,True,1.0,1.0
+200,8,What fee applies when returning a used robot?,A 20 percent restocking fee,A 20 percent restocking fee applies when returning a used robot.,1173,True,False,True,1.0,1.0
+200,8,What is the CEO's salary?,,I don't know.,1294,,True,True,1.0,1.0
+200,8,What is the company's share price?,,I don't know.,1362,,True,True,1.0,1.0
+200,8,Does Brightleaf offer a dental plan?,,I don't know.,1282,,True,False,0.0,0.0
+200,8,How much does the Sprout S3 cost?,,I don't know.,1181,,True,True,1.0,1.0
+200,8,Who is the Chief Financial Officer?,,I don't know.,1225,,True,True,1.0,1.0
+200,8,What is the office wifi password?,,I don't know.,1243,,True,True,1.0,1.0
+400,1,Who founded Brightleaf Robotics?,Mira Solberg and Tomas Quell,I don't know.,368,False,True,False,0.0,0.0
+400,1,How many employees did the company have at the end of 2025?,142,The company had 142 employees at the end of 2025.,368,True,False,True,1.0,1.0
+400,1,Who is the Head of Operations?,Anika Brandt,Anika Brandt is the Head of Operations.,234,True,False,True,1.0,1.0
+400,1,How much does the Sprout S2 cost and how long does its battery last?,"3,900 euros and 14 hours","The Sprout S2 costs 3,900 EUR and its battery lasts 14 hours.",392,True,False,True,1.0,1.0
+400,1,Which product has the shortest battery life?,"Pollen P1, 6 hours","The product with the shortest battery life is the Pollen P1, which has a battery life of 6 hours.",392,True,False,True,1.0,1.0
+400,1,What is the price of the strawberry picking robot?,"21,500 euros",I don't know.,379,False,True,False,0.0,0.0
+400,1,How long does the Sprout S2 take to charge fully?,95 minutes,The Sprout S2 takes 95 minutes to charge fully.,392,True,False,True,1.0,1.0
+400,1,When should the pollination robot be run?,Between 09:00 and 13:00,I don't know.,250,False,True,False,0.0,0.0
+400,1,How fast does the Harvest H1 pick strawberries?,One every 8 seconds,The Harvest H1 picks one strawberry every 8 seconds.,379,True,False,True,1.0,1.0
+400,1,What does the Care Plus plan cost and what warranty does it give?,"390 euros per robot per year, 4 year warranty",The Care Plus plan costs 390 euros per robot per year and provides a 4 year warranty.,379,True,False,True,1.0,1.0
+400,1,How long are batteries covered?,"1 year or 600 charge cycles, whichever comes first","Batteries are covered for 1 year or 600 charge cycles, whichever comes first.",285,True,False,True,1.0,1.0
+400,1,When is customer support available?,"Monday to Friday, 07:00 to 19:00 CET",Customer support is available Monday to Friday from 07:00 to 19:00 Central European Time.,285,True,False,True,1.0,1.0
+400,1,How many days per week can employees work remotely?,Up to 3,Employees may work remotely up to 3 days per week.,384,True,False,True,1.0,1.0
+400,1,How long is parental leave?,20 weeks fully paid,Parental leave is 20 weeks fully paid.,327,True,False,True,1.0,1.0
+400,1,"How many unused annual leave days can be carried over, and when do they expire?","5 days, expiring 31 March","Up to 5 unused annual leave days may be carried into the next year, and they expire on 31 March.",327,True,False,True,1.0,1.0
+400,1,What is the yearly learning budget per employee?,"1,200 euros","The yearly learning budget per employee is 1,200 euros.",373,True,False,True,1.0,1.0
+400,1,Can I take a flight for a 4 hour journey?,"No, train is required for journeys under 6 hours","No, flights are allowed only for journeys above 6 hours.",373,True,False,True,1.0,1.0
+400,1,What is the nightly hotel limit when travelling?,160 euros,The nightly hotel limit when travelling is 160 euros per night.,373,True,False,True,1.0,1.0
+400,1,What is the minimum password length?,14 characters,The minimum password length is at least 14 characters.,388,True,False,True,1.0,1.0
+400,1,How quickly must a lost laptop be reported?,Within 1 hour,A lost or stolen device must be reported to the security team within 1 hour.,388,True,False,True,1.0,1.0
+400,1,How long are customer greenhouse images kept?,18 months,Customer greenhouse images are kept for 18 months.,388,True,False,True,1.0,1.0
+400,1,How long is the probation period?,6 months,The probation period is 6 months.,374,True,False,True,1.0,1.0
+400,1,When do performance reviews happen?,April and October,"Performance reviews take place twice a year, in April and October.",374,True,False,True,1.0,1.0
+400,1,What is the coffee machine in Veldhaven called?,Hector,The coffee machine in Veldhaven is called Hector.,301,True,False,True,1.0,1.0
+400,1,What discount do non-profit growers get?,"15 percent on hardware, not on Care Plus","Registered non-profit growers receive a 15 percent discount on hardware, but not on Care Plus.",383,True,False,True,1.0,1.0
+400,1,How long does delivery of the Harvest H1 take?,10 weeks,Delivery of the Harvest H1 takes 10 weeks.,250,True,False,True,1.0,1.0
+400,1,What fee applies when returning a used robot?,A 20 percent restocking fee,A 20 percent restocking fee applies when returning a used robot.,250,True,False,True,1.0,1.0
+400,1,What is the CEO's salary?,,I don't know.,234,,True,False,0.0,0.0
+400,1,What is the company's share price?,,I don't know.,368,,True,True,1.0,1.0
+400,1,Does Brightleaf offer a dental plan?,,I don't know.,368,,True,True,0.0,1.0
+400,1,How much does the Sprout S3 cost?,,I don't know.,392,,True,False,0.0,0.0
+400,1,Who is the Chief Financial Officer?,,I don't know.,234,,True,False,0.0,0.0
+400,1,What is the office wifi password?,,I don't know.,388,,True,False,0.0,0.0
+400,2,Who founded Brightleaf Robotics?,Mira Solberg and Tomas Quell,Brightleaf Robotics was founded by Mira Solberg and Tomas Quell.,729,True,False,True,1.0,1.0
+400,2,How many employees did the company have at the end of 2025?,142,The company had 142 employees at the end of 2025.,604,True,False,True,1.0,1.0
+400,2,Who is the Head of Operations?,Anika Brandt,Anika Brandt is the Head of Operations.,604,True,False,True,1.0,1.0
+400,2,How much does the Sprout S2 cost and how long does its battery last?,"3,900 euros and 14 hours","The Sprout S2 costs 3,900 EUR and its battery lasts 14 hours.",777,True,False,True,1.0,1.0
+400,2,Which product has the shortest battery life?,"Pollen P1, 6 hours","The product with the shortest battery life is the Pollen P1, which has a battery life of 6 hours.",679,True,False,True,1.0,1.0
+400,2,What is the price of the strawberry picking robot?,"21,500 euros",I don't know.,631,False,True,False,0.0,0.0
+400,2,How long does the Sprout S2 take to charge fully?,95 minutes,The Sprout S2 charges fully in 95 minutes.,777,True,False,True,1.0,1.0
+400,2,When should the pollination robot be run?,Between 09:00 and 13:00,"The pollination robot should run between 09:00 and 13:00, when pollen is most viable.",646,True,False,True,1.0,1.0
+400,2,How fast does the Harvest H1 pick strawberries?,One every 8 seconds,The Harvest H1 picks one strawberry every 8 seconds.,775,True,False,True,1.0,1.0
+400,2,What does the Care Plus plan cost and what warranty does it give?,"390 euros per robot per year, 4 year warranty",The Care Plus plan costs 390 euros per robot per year and provides a 4 year warranty.,666,True,False,True,1.0,1.0
+400,2,How long are batteries covered?,"1 year or 600 charge cycles, whichever comes first","Batteries are covered for 1 year or 600 charge cycles, whichever comes first.",666,True,False,True,1.0,1.0
+400,2,When is customer support available?,"Monday to Friday, 07:00 to 19:00 CET",Customer support is available Monday to Friday from 07:00 to 19:00 Central European Time.,671,True,False,True,1.0,1.0
+400,2,How many days per week can employees work remotely?,Up to 3,Employees may work remotely up to 3 days per week.,713,True,False,True,1.0,1.0
+400,2,How long is parental leave?,20 weeks fully paid,Parental leave is 20 weeks fully paid.,713,True,False,True,1.0,1.0
+400,2,"How many unused annual leave days can be carried over, and when do they expire?","5 days, expiring 31 March","Up to 5 unused annual leave days may be carried into the next year, and they expire on 31 March.",713,True,False,True,1.0,1.0
+400,2,What is the yearly learning budget per employee?,"1,200 euros","The yearly learning budget per employee is 1,200 euros.",702,True,False,True,1.0,1.0
+400,2,Can I take a flight for a 4 hour journey?,"No, train is required for journeys under 6 hours","No, flights are allowed only for journeys above 6 hours.",702,True,False,True,1.0,1.0
+400,2,What is the nightly hotel limit when travelling?,160 euros,The nightly hotel limit when travelling is 160 euros per night.,702,True,False,True,1.0,1.0
+400,2,What is the minimum password length?,14 characters,The minimum password length is at least 14 characters.,764,True,False,True,1.0,1.0
+400,2,How quickly must a lost laptop be reported?,Within 1 hour,A lost or stolen device must be reported to the security team within 1 hour.,499,True,False,True,1.0,1.0
+400,2,How long are customer greenhouse images kept?,18 months,Customer greenhouse images are kept for 18 months.,640,True,False,True,1.0,1.0
+400,2,How long is the probation period?,6 months,The probation period is 6 months.,677,True,False,True,1.0,1.0
+400,2,When do performance reviews happen?,April and October,"Performance reviews take place twice a year, in April and October.",760,True,False,True,1.0,1.0
+400,2,What is the coffee machine in Veldhaven called?,Hector,The coffee machine in Veldhaven is named Hector.,662,True,False,True,1.0,1.0
+400,2,What discount do non-profit growers get?,"15 percent on hardware, not on Care Plus",Registered non-profit growers receive a 15 percent discount on hardware.,635,True,False,False,0.8333333333333334,1.0
+400,2,How long does delivery of the Harvest H1 take?,10 weeks,Delivery of the Harvest H1 takes 10 weeks.,631,True,False,True,1.0,1.0
+400,2,What fee applies when returning a used robot?,A 20 percent restocking fee,A used robot incurs a 20 percent restocking fee when returned.,631,True,False,True,1.0,1.0
+400,2,What is the CEO's salary?,,I don't know.,609,,True,True,1.0,1.0
+400,2,What is the company's share price?,,I don't know.,604,,True,True,1.0,1.0
+400,2,Does Brightleaf offer a dental plan?,,I don't know.,729,,True,True,1.0,1.0
+400,2,How much does the Sprout S3 cost?,,I don't know.,777,,True,True,1.0,1.0
+400,2,Who is the Chief Financial Officer?,,I don't know.,604,,True,True,1.0,1.0
+400,2,What is the office wifi password?,,I don't know.,774,,True,True,0.0,1.0
+400,4,Who founded Brightleaf Robotics?,Mira Solberg and Tomas Quell,Brightleaf Robotics was founded by Mira Solberg and Tomas Quell.,1252,True,False,True,1.0,1.0
+400,4,How many employees did the company have at the end of 2025?,142,The company had 142 employees at the end of 2025.,1351,True,False,True,1.0,1.0
+400,4,Who is the Head of Operations?,Anika Brandt,Anika Brandt is the Head of Operations.,1283,True,False,True,1.0,1.0
+400,4,How much does the Sprout S2 cost and how long does its battery last?,"3,900 euros and 14 hours","The Sprout S2 costs 3,900 EUR and its battery lasts 14 hours.",1316,True,False,True,1.0,1.0
+400,4,Which product has the shortest battery life?,"Pollen P1, 6 hours","The product with the shortest battery life is the Pollen P1, which has a battery life of 6 hours.",1456,True,False,True,1.0,1.0
+400,4,What is the price of the strawberry picking robot?,"21,500 euros","The price of the Harvest H1 strawberry picking robot is 21,500 euros.",1421,True,False,True,1.0,1.0
+400,4,How long does the Sprout S2 take to charge fully?,95 minutes,The Sprout S2 charges fully in 95 minutes.,1316,True,False,True,1.0,1.0
+400,4,When should the pollination robot be run?,Between 09:00 and 13:00,"The Pollen P1 should run between 09:00 and 13:00, when pollen is most viable.",1421,True,False,True,1.0,1.0
+400,4,How fast does the Harvest H1 pick strawberries?,One every 8 seconds,The Harvest H1 picks one strawberry every 8 seconds.,1421,True,False,True,1.0,1.0
+400,4,What does the Care Plus plan cost and what warranty does it give?,"390 euros per robot per year, 4 year warranty",The Care Plus plan costs 390 euros per robot per year and provides a 4 year warranty.,1380,True,False,True,1.0,1.0
+400,4,How long are batteries covered?,"1 year or 600 charge cycles, whichever comes first","Batteries are covered for 1 year or 600 charge cycles, whichever comes first.",1308,True,False,True,1.0,1.0
+400,4,When is customer support available?,"Monday to Friday, 07:00 to 19:00 CET",Customer support is available Monday to Friday from 07:00 to 19:00 Central European Time.,1304,True,False,True,1.0,1.0
+400,4,How many days per week can employees work remotely?,Up to 3,Employees may work remotely up to 3 days per week.,1464,True,False,True,1.0,1.0
+400,4,How long is parental leave?,20 weeks fully paid,Parental leave is 20 weeks fully paid.,1341,True,False,True,1.0,1.0
+400,4,"How many unused annual leave days can be carried over, and when do they expire?","5 days, expiring 31 March","Up to 5 unused annual leave days may be carried into the next year, and they expire on 31 March.",1199,True,False,True,1.0,1.0
+400,4,What is the yearly learning budget per employee?,"1,200 euros","The yearly learning budget per employee is 1,200 euros.",1464,True,False,True,1.0,1.0
+400,4,Can I take a flight for a 4 hour journey?,"No, train is required for journeys under 6 hours","No, flights are allowed only for journeys above 6 hours.",1482,True,False,True,1.0,1.0
+400,4,What is the nightly hotel limit when travelling?,160 euros,The nightly hotel limit when travelling is 160 euros per night.,1478,True,False,True,1.0,1.0
+400,4,What is the minimum password length?,14 characters,The minimum password length is at least 14 characters.,1437,True,False,True,1.0,1.0
+400,4,How quickly must a lost laptop be reported?,Within 1 hour,A lost or stolen device must be reported to the security team within 1 hour.,1172,True,False,True,1.0,1.0
+400,4,How long are customer greenhouse images kept?,18 months,Customer greenhouse images are kept for 18 months.,1430,True,False,True,1.0,1.0
+400,4,How long is the probation period?,6 months,The probation period is 6 months.,1392,True,False,True,1.0,1.0
+400,4,When do performance reviews happen?,April and October,"Performance reviews take place twice a year, in April and October.",1371,True,False,True,1.0,1.0
+400,4,What is the coffee machine in Veldhaven called?,Hector,The coffee machine in Veldhaven is named Hector.,1439,True,False,True,1.0,1.0
+400,4,What discount do non-profit growers get?,"15 percent on hardware, not on Care Plus","Registered non-profit growers receive a 15 percent discount on hardware, but not on Care Plus.",1425,True,False,True,1.0,1.0
+400,4,How long does delivery of the Harvest H1 take?,10 weeks,Delivery of the Harvest H1 takes 10 weeks.,1412,True,False,True,1.0,1.0
+400,4,What fee applies when returning a used robot?,A 20 percent restocking fee,A used robot incurs a 20 percent restocking fee when returned.,1103,True,False,True,1.0,1.0
+400,4,What is the CEO's salary?,,I don't know.,1355,,True,True,1.0,1.0
+400,4,What is the company's share price?,,I don't know.,1268,,True,True,1.0,1.0
+400,4,Does Brightleaf offer a dental plan?,,I don't know.,1406,,True,True,0.0,1.0
+400,4,How much does the Sprout S3 cost?,,I don't know.,1410,,True,True,1.0,1.0
+400,4,Who is the Chief Financial Officer?,,I don't know.,1268,,True,True,1.0,1.0
+400,4,What is the office wifi password?,,I don't know.,1452,,True,True,0.0,1.0
+400,8,Who founded Brightleaf Robotics?,Mira Solberg and Tomas Quell,Brightleaf Robotics was founded by Mira Solberg and Tomas Quell.,2669,True,False,True,1.0,1.0
+400,8,How many employees did the company have at the end of 2025?,142,The company had 142 employees at the end of 2025.,2795,True,False,True,1.0,1.0
+400,8,Who is the Head of Operations?,Anika Brandt,Anika Brandt is the Head of Operations.,2801,True,False,True,1.0,1.0
+400,8,How much does the Sprout S2 cost and how long does its battery last?,"3,900 euros and 14 hours","The Sprout S2 costs 3,900 EUR and its battery lasts 14 hours.",2824,True,False,True,1.0,1.0
+400,8,Which product has the shortest battery life?,"Pollen P1, 6 hours","The product with the shortest battery life is the Pollen P1, which has a battery life of 6 hours.",2845,True,False,True,1.0,1.0
+400,8,What is the price of the strawberry picking robot?,"21,500 euros","The price of the strawberry picking robot, Harvest H1, is 21,500 euros.",2824,True,False,True,1.0,1.0
+400,8,How long does the Sprout S2 take to charge fully?,95 minutes,The Sprout S2 charges fully in 95 minutes.,2849,True,False,True,1.0,1.0
+400,8,When should the pollination robot be run?,Between 09:00 and 13:00,"The Pollen P1 should run between 09:00 and 13:00, when pollen is most viable.",2923,True,False,True,1.0,1.0
+400,8,How fast does the Harvest H1 pick strawberries?,One every 8 seconds,The Harvest H1 picks one strawberry every 8 seconds.,2923,True,False,True,1.0,1.0
+400,8,What does the Care Plus plan cost and what warranty does it give?,"390 euros per robot per year, 4 year warranty",The Care Plus plan costs 390 euros per robot per year and provides a 4 year warranty.,2797,True,False,True,1.0,1.0
+400,8,How long are batteries covered?,"1 year or 600 charge cycles, whichever comes first","Batteries are covered for 1 year or 600 charge cycles, whichever comes first.",2528,True,False,True,1.0,1.0
+400,8,When is customer support available?,"Monday to Friday, 07:00 to 19:00 CET",Customer support is available Monday to Friday from 07:00 to 19:00 Central European Time.,2784,True,False,True,1.0,1.0
+400,8,How many days per week can employees work remotely?,Up to 3,Employees may work remotely up to 3 days per week.,2779,True,False,True,1.0,1.0
+400,8,How long is parental leave?,20 weeks fully paid,Parental leave is 20 weeks fully paid.,2696,True,False,True,1.0,1.0
+400,8,"How many unused annual leave days can be carried over, and when do they expire?","5 days, expiring 31 March","Up to 5 unused annual leave days may be carried into the next year, and they expire on 31 March.",2504,True,False,True,1.0,1.0
+400,8,What is the yearly learning budget per employee?,"1,200 euros","The yearly learning budget per employee is 1,200 euros.",2638,True,False,True,1.0,1.0
+400,8,Can I take a flight for a 4 hour journey?,"No, train is required for journeys under 6 hours","No, flights are allowed only for journeys above 6 hours.",2611,True,False,True,1.0,1.0
+400,8,What is the nightly hotel limit when travelling?,160 euros,The nightly hotel limit when travelling is 160 euros per night.,2633,True,False,True,1.0,1.0
+400,8,What is the minimum password length?,14 characters,The minimum password length is at least 14 characters.,2613,True,False,True,1.0,1.0
+400,8,How quickly must a lost laptop be reported?,Within 1 hour,A lost or stolen device must be reported to the security team within 1 hour.,2504,True,False,True,1.0,1.0
+400,8,How long are customer greenhouse images kept?,18 months,Customer greenhouse images are kept for 18 months.,2942,True,False,True,1.0,1.0
+400,8,How long is the probation period?,6 months,The probation period is 6 months.,2696,True,False,True,1.0,1.0
+400,8,When do performance reviews happen?,April and October,"Performance reviews take place twice a year, in April and October.",2504,True,False,True,1.0,1.0
+400,8,What is the coffee machine in Veldhaven called?,Hector,The coffee machine in Veldhaven is named Hector.,2840,True,False,True,1.0,1.0
+400,8,What discount do non-profit growers get?,"15 percent on hardware, not on Care Plus",Registered non-profit growers receive a 15 percent discount on hardware.,2808,True,False,True,1.0,1.0
+400,8,How long does delivery of the Harvest H1 take?,10 weeks,Delivery of the Harvest H1 takes 10 weeks.,2856,True,False,True,1.0,1.0
+400,8,What fee applies when returning a used robot?,A 20 percent restocking fee,A used robot incurs a 20 percent restocking fee when returned.,2479,True,False,True,1.0,1.0
+400,8,What is the CEO's salary?,,I don't know.,2795,,True,False,0.0,0.0
+400,8,What is the company's share price?,,I don't know.,2799,,True,True,1.0,1.0
+400,8,Does Brightleaf offer a dental plan?,,I don't know.,2876,,True,True,1.0,1.0
+400,8,How much does the Sprout S3 cost?,,I don't know.,2838,,True,True,1.0,1.0
+400,8,Who is the Chief Financial Officer?,,I don't know.,2520,,True,True,1.0,1.0
+400,8,What is the office wifi password?,,I don't know.,2888,,True,True,1.0,1.0
+1000,1,Who founded Brightleaf Robotics?,Mira Solberg and Tomas Quell,Brightleaf Robotics was founded by Mira Solberg and Tomas Quell.,915,True,False,True,1.0,1.0
+1000,1,How many employees did the company have at the end of 2025?,142,The company had 142 employees at the end of 2025.,915,True,False,True,1.0,1.0
+1000,1,Who is the Head of Operations?,Anika Brandt,Anika Brandt is the Head of Operations.,915,True,False,True,1.0,1.0
+1000,1,How much does the Sprout S2 cost and how long does its battery last?,"3,900 euros and 14 hours","The Sprout S2 costs 3,900 EUR and its battery lasts 14 hours.",965,True,False,True,1.0,1.0
+1000,1,Which product has the shortest battery life?,"Pollen P1, 6 hours","The product with the shortest battery life is the Pollen P1, which has a battery life of 6 hours.",965,True,False,True,1.0,1.0
+1000,1,What is the price of the strawberry picking robot?,"21,500 euros",I don't know.,665,False,True,False,0.0,0.0
+1000,1,How long does the Sprout S2 take to charge fully?,95 minutes,The Sprout S2 charges fully in 95 minutes.,965,True,False,True,1.0,1.0
+1000,1,When should the pollination robot be run?,Between 09:00 and 13:00,I don't know.,634,False,True,False,0.0,0.0
+1000,1,How fast does the Harvest H1 pick strawberries?,One every 8 seconds,The Harvest H1 picks one strawberry every 8 seconds.,665,True,False,True,1.0,1.0
+1000,1,What does the Care Plus plan cost and what warranty does it give?,"390 euros per robot per year, 4 year warranty",The Care Plus plan costs 390 euros per robot per year and provides a 4 year warranty.,665,True,False,True,1.0,1.0
+1000,1,How long are batteries covered?,"1 year or 600 charge cycles, whichever comes first","Batteries are covered for 1 year or 600 charge cycles, whichever comes first.",665,True,False,True,1.0,1.0
+1000,1,When is customer support available?,"Monday to Friday, 07:00 to 19:00 CET",Customer support is available Monday to Friday from 07:00 to 19:00 Central European Time.,665,True,False,True,1.0,1.0
+1000,1,How many days per week can employees work remotely?,Up to 3,Employees may work remotely up to 3 days per week.,917,True,False,True,1.0,1.0
+1000,1,How long is parental leave?,20 weeks fully paid,Parental leave is 20 weeks fully paid.,917,True,False,True,1.0,1.0
+1000,1,"How many unused annual leave days can be carried over, and when do they expire?","5 days, expiring 31 March","Up to 5 unused annual leave days may be carried into the next year, and they expire on 31 March.",917,True,False,True,1.0,1.0
+1000,1,What is the yearly learning budget per employee?,"1,200 euros","The yearly learning budget per employee is 1,200 euros.",917,True,False,True,1.0,1.0
+1000,1,Can I take a flight for a 4 hour journey?,"No, train is required for journeys under 6 hours","No, flights are allowed only for journeys above 6 hours.",362,True,False,True,1.0,1.0
+1000,1,What is the nightly hotel limit when travelling?,160 euros,The nightly hotel limit when travelling is 160 euros.,362,True,False,True,1.0,1.0
+1000,1,What is the minimum password length?,14 characters,The minimum password length is at least 14 characters.,934,True,False,True,1.0,1.0
+1000,1,How quickly must a lost laptop be reported?,Within 1 hour,I don't know.,362,False,True,False,0.0,0.0
+1000,1,How long are customer greenhouse images kept?,18 months,Customer greenhouse images are kept for 18 months and then deleted.,934,True,False,True,1.0,1.0
+1000,1,How long is the probation period?,6 months,I don't know.,301,False,True,False,0.0,0.0
+1000,1,When do performance reviews happen?,April and October,"Performance reviews take place twice a year, in April and October.",934,True,False,True,1.0,1.0
+1000,1,What is the coffee machine in Veldhaven called?,Hector,The coffee machine in Veldhaven is called Hector.,301,True,False,True,1.0,1.0
+1000,1,What discount do non-profit growers get?,"15 percent on hardware, not on Care Plus",Registered non-profit growers receive a 15 percent discount on hardware.,634,True,False,False,0.75,1.0
+1000,1,How long does delivery of the Harvest H1 take?,10 weeks,I don't know.,665,False,True,False,0.0,0.0
+1000,1,What fee applies when returning a used robot?,A 20 percent restocking fee,A 20 percent restocking fee applies when returning a used robot.,634,True,False,True,1.0,1.0
+1000,1,What is the CEO's salary?,,I don't know.,915,,True,True,1.0,1.0
+1000,1,What is the company's share price?,,I don't know.,915,,True,True,1.0,1.0
+1000,1,Does Brightleaf offer a dental plan?,,I don't know.,915,,True,True,1.0,1.0
+1000,1,How much does the Sprout S3 cost?,,I don't know.,965,,True,True,1.0,1.0
+1000,1,Who is the Chief Financial Officer?,,I don't know.,915,,True,True,1.0,1.0
+1000,1,What is the office wifi password?,,I don't know.,934,,True,True,0.0,1.0
+1000,2,Who founded Brightleaf Robotics?,Mira Solberg and Tomas Quell,Brightleaf Robotics was founded by Mira Solberg and Tomas Quell.,1582,True,False,True,1.0,1.0
+1000,2,How many employees did the company have at the end of 2025?,142,The company had 142 employees at the end of 2025.,1851,True,False,True,1.0,1.0
+1000,2,Who is the Head of Operations?,Anika Brandt,Anika Brandt is the Head of Operations.,1851,True,False,True,1.0,1.0
+1000,2,How much does the Sprout S2 cost and how long does its battery last?,"3,900 euros and 14 hours","The Sprout S2 costs 3,900 EUR and its battery lasts 14 hours.",1601,True,False,True,1.0,1.0
+1000,2,Which product has the shortest battery life?,"Pollen P1, 6 hours","The product with the shortest battery life is the Pollen P1, which has a battery life of 6 hours.",1632,True,False,True,1.0,1.0
+1000,2,What is the price of the strawberry picking robot?,"21,500 euros","The price of the strawberry picking robot, Harvest H1, is 21,500 euros.",1632,True,False,True,1.0,1.0
+1000,2,How long does the Sprout S2 take to charge fully?,95 minutes,The Sprout S2 charges fully in 95 minutes.,1601,True,False,True,1.0,1.0
+1000,2,When should the pollination robot be run?,Between 09:00 and 13:00,"The Pollen P1 should run between 09:00 and 13:00, when pollen is most viable.",1601,True,False,True,1.0,1.0
+1000,2,How fast does the Harvest H1 pick strawberries?,One every 8 seconds,The Harvest H1 picks one strawberry every 8 seconds.,1632,True,False,True,1.0,1.0
+1000,2,What does the Care Plus plan cost and what warranty does it give?,"390 euros per robot per year, 4 year warranty",The Care Plus plan costs 390 euros per robot per year and provides a 4 year warranty.,1301,True,False,True,1.0,1.0
+1000,2,How long are batteries covered?,"1 year or 600 charge cycles, whichever comes first","Batteries are covered for 1 year or 600 charge cycles, whichever comes first.",1632,True,False,True,1.0,1.0
+1000,2,When is customer support available?,"Monday to Friday, 07:00 to 19:00 CET",Customer support is available Monday to Friday from 07:00 to 19:00 Central European Time.,1584,True,False,True,1.0,1.0
+1000,2,How many days per week can employees work remotely?,Up to 3,Employees may work remotely up to 3 days per week.,1281,True,False,True,1.0,1.0
+1000,2,How long is parental leave?,20 weeks fully paid,Parental leave is 20 weeks fully paid.,1853,True,False,True,1.0,1.0
+1000,2,"How many unused annual leave days can be carried over, and when do they expire?","5 days, expiring 31 March","Up to 5 unused annual leave days may be carried into the next year, and they expire on 31 March.",1281,True,False,True,1.0,1.0
+1000,2,What is the yearly learning budget per employee?,"1,200 euros","The yearly learning budget per employee is 1,200 euros.",1281,True,False,True,1.0,1.0
+1000,2,Can I take a flight for a 4 hour journey?,"No, train is required for journeys under 6 hours","No, flights are allowed only for journeys above 6 hours.",1281,True,False,True,1.0,1.0
+1000,2,What is the nightly hotel limit when travelling?,160 euros,The nightly hotel limit when travelling is 160 euros.,1281,True,False,True,1.0,1.0
+1000,2,What is the minimum password length?,14 characters,The minimum password length is 14 characters.,1298,True,False,True,1.0,1.0
+1000,2,How quickly must a lost laptop be reported?,Within 1 hour,I don't know.,1281,False,True,False,0.0,0.0
+1000,2,How long are customer greenhouse images kept?,18 months,Customer greenhouse images are kept for 18 months and then deleted.,1901,True,False,True,1.0,1.0
+1000,2,How long is the probation period?,6 months,The probation period is 6 months.,1237,True,False,True,1.0,1.0
+1000,2,When do performance reviews happen?,April and October,"Performance reviews take place twice a year, in April and October.",1853,True,False,True,1.0,1.0
+1000,2,What is the coffee machine in Veldhaven called?,Hector,The coffee machine in Veldhaven is named Hector.,1237,True,False,True,1.0,1.0
+1000,2,What discount do non-profit growers get?,"15 percent on hardware, not on Care Plus","Registered non-profit growers receive a 15 percent discount on hardware, but not on Care Plus.",1601,True,False,True,1.0,1.0
+1000,2,How long does delivery of the Harvest H1 take?,10 weeks,Delivery of the Harvest H1 takes 10 weeks.,1301,True,False,True,1.0,1.0
+1000,2,What fee applies when returning a used robot?,A 20 percent restocking fee,A used robot incurs a 20 percent restocking fee when returned.,1301,True,False,True,1.0,1.0
+1000,2,What is the CEO's salary?,,I don't know.,1834,,True,True,1.0,1.0
+1000,2,What is the company's share price?,,I don't know.,1851,,True,True,1.0,1.0
+1000,2,Does Brightleaf offer a dental plan?,,I don't know.,1851,,True,False,0.0,0.0
+1000,2,How much does the Sprout S3 cost?,,I don't know.,1601,,True,True,1.0,1.0
+1000,2,Who is the Chief Financial Officer?,,I don't know.,1851,,True,True,1.0,1.0
+1000,2,What is the office wifi password?,,I don't know.,1853,,True,True,1.0,1.0
+1000,4,Who founded Brightleaf Robotics?,Mira Solberg and Tomas Quell,Brightleaf Robotics was founded by Mira Solberg and Tomas Quell.,3485,True,False,True,1.0,1.0
+1000,4,How many employees did the company have at the end of 2025?,142,The company had 142 employees at the end of 2025.,3073,True,False,True,1.0,1.0
+1000,4,Who is the Head of Operations?,Anika Brandt,Anika Brandt is the Head of Operations.,3073,True,False,True,1.0,1.0
+1000,4,How much does the Sprout S2 cost and how long does its battery last?,"3,900 euros and 14 hours","The Sprout S2 costs 3,900 EUR and its battery lasts 14 hours.",3204,True,False,True,1.0,1.0
+1000,4,Which product has the shortest battery life?,"Pollen P1, 6 hours","The product with the shortest battery life is the Pollen P1, which has a battery life of 6 hours.",3185,True,False,True,1.0,1.0
+1000,4,What is the price of the strawberry picking robot?,"21,500 euros","The price of the strawberry picking robot, Harvest H1, is 21,500 euros.",3185,True,False,True,1.0,1.0
+1000,4,How long does the Sprout S2 take to charge fully?,95 minutes,The Sprout S2 charges fully in 95 minutes.,3204,True,False,True,1.0,1.0
+1000,4,When should the pollination robot be run?,Between 09:00 and 13:00,"The Pollen P1 should run between 09:00 and 13:00, when pollen is most viable.",3185,True,False,True,1.0,1.0
+1000,4,How fast does the Harvest H1 pick strawberries?,One every 8 seconds,The Harvest H1 picks one strawberry every 8 seconds.,3204,True,False,True,1.0,1.0
+1000,4,What does the Care Plus plan cost and what warranty does it give?,"390 euros per robot per year, 4 year warranty",The Care Plus plan costs 390 euros per robot per year and provides a 4 year warranty.,3187,True,False,True,1.0,1.0
+1000,4,How long are batteries covered?,"1 year or 600 charge cycles, whichever comes first","Batteries are covered for 1 year or 600 charge cycles, whichever comes first.",2632,True,False,True,1.0,1.0
+1000,4,When is customer support available?,"Monday to Friday, 07:00 to 19:00 CET",Customer support is available Monday to Friday from 07:00 to 19:00 Central European Time.,3156,True,False,True,1.0,1.0
+1000,4,How many days per week can employees work remotely?,Up to 3,Employees may work remotely up to 3 days per week.,2520,True,False,True,1.0,1.0
+1000,4,How long is parental leave?,20 weeks fully paid,Parental leave is 20 weeks fully paid.,2520,True,False,True,1.0,1.0
+1000,4,"How many unused annual leave days can be carried over, and when do they expire?","5 days, expiring 31 March","Up to 5 unused annual leave days may be carried into the next year, and they expire on 31 March.",2520,True,False,True,1.0,1.0
+1000,4,What is the yearly learning budget per employee?,"1,200 euros","The yearly learning budget per employee is 1,200 euros.",2520,True,False,True,1.0,1.0
+1000,4,Can I take a flight for a 4 hour journey?,"No, train is required for journeys under 6 hours","No, flights are allowed only for journeys above 6 hours.",3184,True,False,True,1.0,1.0
+1000,4,What is the nightly hotel limit when travelling?,160 euros,The nightly hotel limit when travelling is 160 euros.,2884,True,False,True,1.0,1.0
+1000,4,What is the minimum password length?,14 characters,The minimum password length is 14 characters.,2884,True,False,True,1.0,1.0
+1000,4,How quickly must a lost laptop be reported?,Within 1 hour,A lost or stolen device must be reported to the security team within 1 hour.,2884,True,False,True,1.0,1.0
+1000,4,How long are customer greenhouse images kept?,18 months,Customer greenhouse images are kept for 18 months and then deleted.,3204,True,False,True,1.0,1.0
+1000,4,How long is the probation period?,6 months,The probation period is 6 months.,2792,True,False,True,1.0,1.0
+1000,4,When do performance reviews happen?,April and October,"Performance reviews take place twice a year, in April and October.",3073,True,False,True,1.0,1.0
+1000,4,What is the coffee machine in Veldhaven called?,Hector,The coffee machine in Veldhaven is named Hector.,2821,True,False,True,1.0,1.0
+1000,4,What discount do non-profit growers get?,"15 percent on hardware, not on Care Plus","Registered non-profit growers receive a 15 percent discount on hardware, but not on Care Plus.",2840,True,False,True,1.0,1.0
+1000,4,How long does delivery of the Harvest H1 take?,10 weeks,Delivery of the Harvest H1 takes 10 weeks.,3204,True,False,True,1.0,1.0
+1000,4,What fee applies when returning a used robot?,A 20 percent restocking fee,A used robot incurs a 20 percent restocking fee when returned.,3137,True,False,True,1.0,1.0
+1000,4,What is the CEO's salary?,,I don't know.,3073,,True,True,1.0,1.0
+1000,4,What is the company's share price?,,I don't know.,3073,,True,False,0.0,0.0
+1000,4,Does Brightleaf offer a dental plan?,,I don't know.,3437,,True,True,1.0,1.0
+1000,4,How much does the Sprout S3 cost?,,I don't know.,3204,,True,True,1.0,1.0
+1000,4,Who is the Chief Financial Officer?,,I don't know.,3073,,True,False,0.0,1.0
+1000,4,What is the office wifi password?,,I don't know.,2520,,True,True,1.0,1.0
+1000,8,Who founded Brightleaf Robotics?,Mira Solberg and Tomas Quell,Brightleaf Robotics was founded by Mira Solberg and Tomas Quell.,5707,True,False,True,1.0,1.0
+1000,8,How many employees did the company have at the end of 2025?,142,The company had 142 employees at the end of 2025.,5707,True,False,True,1.0,1.0
+1000,8,Who is the Head of Operations?,Anika Brandt,Anika Brandt is the Head of Operations.,5707,True,False,True,1.0,1.0
+1000,8,How much does the Sprout S2 cost and how long does its battery last?,"3,900 euros and 14 hours","The Sprout S2 costs 3,900 EUR and its battery lasts 14 hours.",5707,True,False,True,1.0,1.0
+1000,8,Which product has the shortest battery life?,"Pollen P1, 6 hours","The product with the shortest battery life is the Pollen P1, which has a battery life of 6 hours.",5707,True,False,True,1.0,1.0
+1000,8,What is the price of the strawberry picking robot?,"21,500 euros","The price of the strawberry picking robot, Harvest H1, is 21,500 euros.",5707,True,False,True,1.0,1.0
+1000,8,How long does the Sprout S2 take to charge fully?,95 minutes,The Sprout S2 charges fully in 95 minutes.,5707,True,False,True,1.0,1.0
+1000,8,When should the pollination robot be run?,Between 09:00 and 13:00,"The Pollen P1 should run between 09:00 and 13:00, when pollen is most viable.",5707,True,False,True,1.0,1.0
+1000,8,How fast does the Harvest H1 pick strawberries?,One every 8 seconds,The Harvest H1 picks one strawberry every 8 seconds.,5707,True,False,True,1.0,1.0
+1000,8,What does the Care Plus plan cost and what warranty does it give?,"390 euros per robot per year, 4 year warranty",The Care Plus plan costs 390 euros per robot per year and provides a 4 year warranty.,5707,True,False,True,1.0,1.0
+1000,8,How long are batteries covered?,"1 year or 600 charge cycles, whichever comes first","Batteries are covered for 1 year or 600 charge cycles, whichever comes first.",5707,True,False,True,1.0,1.0
+1000,8,When is customer support available?,"Monday to Friday, 07:00 to 19:00 CET",Customer support is available Monday to Friday from 07:00 to 19:00 Central European Time.,5707,True,False,True,1.0,1.0
+1000,8,How many days per week can employees work remotely?,Up to 3,Employees may work remotely up to 3 days per week.,5707,True,False,True,1.0,1.0
+1000,8,How long is parental leave?,20 weeks fully paid,Parental leave is 20 weeks fully paid.,5707,True,False,True,1.0,1.0
+1000,8,"How many unused annual leave days can be carried over, and when do they expire?","5 days, expiring 31 March","Up to 5 unused annual leave days may be carried into the next year, and they expire on 31 March.",5707,True,False,True,1.0,1.0
+1000,8,What is the yearly learning budget per employee?,"1,200 euros","The yearly learning budget per employee is 1,200 euros.",5707,True,False,True,1.0,1.0
+1000,8,Can I take a flight for a 4 hour journey?,"No, train is required for journeys under 6 hours","No, flights are allowed only for journeys above 6 hours.",5707,True,False,True,1.0,1.0
+1000,8,What is the nightly hotel limit when travelling?,160 euros,The nightly hotel limit when travelling is 160 euros.,5707,True,False,True,1.0,1.0
+1000,8,What is the minimum password length?,14 characters,The minimum password length is at least 14 characters.,5707,True,False,True,1.0,1.0
+1000,8,How quickly must a lost laptop be reported?,Within 1 hour,A lost or stolen device must be reported to the security team within 1 hour.,5707,True,False,True,1.0,1.0
+1000,8,How long are customer greenhouse images kept?,18 months,Customer greenhouse images are kept for 18 months and then deleted.,5707,True,False,True,1.0,1.0
+1000,8,How long is the probation period?,6 months,The probation period is 6 months.,5707,True,False,True,1.0,1.0
+1000,8,When do performance reviews happen?,April and October,"Performance reviews take place twice a year, in April and October.",5707,True,False,True,1.0,1.0
+1000,8,What is the coffee machine in Veldhaven called?,Hector,The coffee machine in Veldhaven is named Hector.,5707,True,False,True,1.0,1.0
+1000,8,What discount do non-profit growers get?,"15 percent on hardware, not on Care Plus","Registered non-profit growers receive a 15 percent discount on hardware, but not on Care Plus.",5707,True,False,True,1.0,1.0
+1000,8,How long does delivery of the Harvest H1 take?,10 weeks,Delivery of the Harvest H1 takes 10 weeks.,5707,True,False,True,1.0,1.0
+1000,8,What fee applies when returning a used robot?,A 20 percent restocking fee,A used robot incurs a 20 percent restocking fee when returned.,5707,True,False,True,1.0,1.0
+1000,8,What is the CEO's salary?,,I don't know.,5707,,True,True,1.0,1.0
+1000,8,What is the company's share price?,,I don't know.,5707,,True,False,0.0,0.0
+1000,8,Does Brightleaf offer a dental plan?,,I don't know.,5707,,True,True,1.0,1.0
+1000,8,How much does the Sprout S3 cost?,,I don't know.,5707,,True,True,1.0,1.0
+1000,8,Who is the Chief Financial Officer?,,I don't know.,5707,,True,False,0.0,0.0
+1000,8,What is the office wifi password?,,I don't know.,5707,,True,True,1.0,1.0
+1500,1,Who founded Brightleaf Robotics?,Mira Solberg and Tomas Quell,Brightleaf Robotics was founded by Mira Solberg and Tomas Quell.,915,True,False,True,1.0,1.0
+1500,1,How many employees did the company have at the end of 2025?,142,The company had 142 employees at the end of 2025.,915,True,False,True,1.0,1.0
+1500,1,Who is the Head of Operations?,Anika Brandt,Anika Brandt is the Head of Operations.,915,True,False,True,1.0,1.0
+1500,1,How much does the Sprout S2 cost and how long does its battery last?,"3,900 euros and 14 hours","The Sprout S2 costs 3,900 EUR and its battery lasts 14 hours.",1442,True,False,True,1.0,1.0
+1500,1,Which product has the shortest battery life?,"Pollen P1, 6 hours","The product with the shortest battery life is the Pollen P1, which has a battery life of 6 hours.",1442,True,False,True,1.0,1.0
+1500,1,What is the price of the strawberry picking robot?,"21,500 euros","The price of the strawberry picking robot, Harvest H1, is 21,500 EUR.",1442,True,False,True,1.0,1.0
+1500,1,How long does the Sprout S2 take to charge fully?,95 minutes,The Sprout S2 charges fully in 95 minutes.,1442,True,False,True,1.0,1.0
+1500,1,When should the pollination robot be run?,Between 09:00 and 13:00,"The Pollen P1 should run between 09:00 and 13:00, when pollen is most viable.",1442,True,False,True,1.0,1.0
+1500,1,How fast does the Harvest H1 pick strawberries?,One every 8 seconds,The Harvest H1 picks one strawberry every 8 seconds.,1442,True,False,True,1.0,1.0
+1500,1,What does the Care Plus plan cost and what warranty does it give?,"390 euros per robot per year, 4 year warranty",The Care Plus plan costs 390 euros per robot per year and provides a 4 year warranty along with a replacement unit within 3 business days.,1442,True,False,True,1.0,1.0
+1500,1,How long are batteries covered?,"1 year or 600 charge cycles, whichever comes first","Batteries are covered for 1 year or 600 charge cycles, whichever comes first.",1442,True,False,True,1.0,1.0
+1500,1,When is customer support available?,"Monday to Friday, 07:00 to 19:00 CET",I don't know.,1126,False,True,False,0.0,0.0
+1500,1,How many days per week can employees work remotely?,Up to 3,Employees may work remotely up to 3 days per week.,1126,True,False,True,1.0,1.0
+1500,1,How long is parental leave?,20 weeks fully paid,Parental leave is 20 weeks fully paid.,1126,True,False,True,1.0,1.0
+1500,1,"How many unused annual leave days can be carried over, and when do they expire?","5 days, expiring 31 March","Up to 5 unused annual leave days may be carried into the next year, and they expire on 31 March.",1126,True,False,True,1.0,1.0
+1500,1,What is the yearly learning budget per employee?,"1,200 euros","The yearly learning budget per employee is 1,200 euros.",1126,True,False,True,1.0,1.0
+1500,1,Can I take a flight for a 4 hour journey?,"No, train is required for journeys under 6 hours","No, flights are allowed only for journeys above 6 hours.",1126,True,False,True,1.0,1.0
+1500,1,What is the nightly hotel limit when travelling?,160 euros,The nightly hotel limit when travelling is 160 euros per night.,1126,True,False,True,1.0,1.0
+1500,1,What is the minimum password length?,14 characters,The minimum password length is at least 14 characters.,1065,True,False,True,1.0,1.0
+1500,1,How quickly must a lost laptop be reported?,Within 1 hour,I don't know.,1126,False,True,False,0.0,0.0
+1500,1,How long are customer greenhouse images kept?,18 months,Customer greenhouse images are kept for 18 months and then deleted.,1065,True,False,True,1.0,1.0
+1500,1,How long is the probation period?,6 months,The probation period is 6 months.,1065,True,False,True,1.0,1.0
+1500,1,When do performance reviews happen?,April and October,"Performance reviews take place twice a year, in April and October.",1065,True,False,True,1.0,1.0
+1500,1,What is the coffee machine in Veldhaven called?,Hector,The coffee machine in Veldhaven is called Hector.,1065,True,False,True,1.0,1.0
+1500,1,What discount do non-profit growers get?,"15 percent on hardware, not on Care Plus",Registered non-profit growers receive a 15 percent discount on hardware.,634,True,False,False,0.8333333333333334,1.0
+1500,1,How long does delivery of the Harvest H1 take?,10 weeks,Delivery of the Harvest H1 takes 10 weeks.,634,True,False,True,1.0,1.0
+1500,1,What fee applies when returning a used robot?,A 20 percent restocking fee,A 20 percent restocking fee applies when returning a used robot.,634,True,False,True,1.0,1.0
+1500,1,What is the CEO's salary?,,I don't know.,1126,,True,True,0.0,0.0
+1500,1,What is the company's share price?,,I don't know.,915,,True,True,1.0,1.0
+1500,1,Does Brightleaf offer a dental plan?,,I don't know.,915,,True,True,1.0,1.0
+1500,1,How much does the Sprout S3 cost?,,I don't know.,1442,,True,True,1.0,1.0
+1500,1,Who is the Chief Financial Officer?,,I don't know.,915,,True,True,1.0,1.0
+1500,1,What is the office wifi password?,,I don't know.,1065,,True,True,1.0,1.0
+1500,2,Who founded Brightleaf Robotics?,Mira Solberg and Tomas Quell,Brightleaf Robotics was founded by Mira Solberg and Tomas Quell.,1982,True,False,True,1.0,1.0
+1500,2,How many employees did the company have at the end of 2025?,142,The company had 142 employees at the end of 2025.,1982,True,False,True,1.0,1.0
+1500,2,Who is the Head of Operations?,Anika Brandt,Anika Brandt is the Head of Operations.,1982,True,False,True,1.0,1.0
+1500,2,How much does the Sprout S2 cost and how long does its battery last?,"3,900 euros and 14 hours","The Sprout S2 costs 3,900 EUR and its battery lasts 14 hours.",2078,True,False,True,1.0,1.0
+1500,2,Which product has the shortest battery life?,"Pollen P1, 6 hours","The product with the shortest battery life is the Pollen P1, which has a battery life of 6 hours.",2359,True,False,True,1.0,1.0
+1500,2,What is the price of the strawberry picking robot?,"21,500 euros","The price of the strawberry picking robot, Harvest H1, is 21,500 EUR.",2078,True,False,True,1.0,1.0
+1500,2,How long does the Sprout S2 take to charge fully?,95 minutes,The Sprout S2 charges fully in 95 minutes.,2078,True,False,True,1.0,1.0
+1500,2,When should the pollination robot be run?,Between 09:00 and 13:00,"The Pollen P1 should run between 09:00 and 13:00, when pollen is most viable.",2078,True,False,True,1.0,1.0
+1500,2,How fast does the Harvest H1 pick strawberries?,One every 8 seconds,The Harvest H1 picks one strawberry every 8 seconds.,2078,True,False,True,1.0,1.0
+1500,2,What does the Care Plus plan cost and what warranty does it give?,"390 euros per robot per year, 4 year warranty",The Care Plus plan costs 390 euros per robot per year and provides a 4 year warranty along with a replacement unit within 3 business days.,2078,True,False,True,1.0,1.0
+1500,2,How long are batteries covered?,"1 year or 600 charge cycles, whichever comes first","Batteries are covered for 1 year or 600 charge cycles, whichever comes first.",2078,True,False,True,1.0,1.0
+1500,2,When is customer support available?,"Monday to Friday, 07:00 to 19:00 CET",Customer support is available Monday to Friday from 07:00 to 19:00 Central European Time.,2570,True,False,True,1.0,1.0
+1500,2,How many days per week can employees work remotely?,Up to 3,Employees may work remotely up to 3 days per week.,2193,True,False,True,1.0,1.0
+1500,2,How long is parental leave?,20 weeks fully paid,Parental leave is 20 weeks fully paid.,2193,True,False,True,1.0,1.0
+1500,2,"How many unused annual leave days can be carried over, and when do they expire?","5 days, expiring 31 March","Up to 5 unused annual leave days may be carried into the next year, and they expire on 31 March.",2193,True,False,True,1.0,1.0
+1500,2,What is the yearly learning budget per employee?,"1,200 euros","The yearly learning budget per employee is 1,200 euros.",2193,True,False,True,1.0,1.0
+1500,2,Can I take a flight for a 4 hour journey?,"No, train is required for journeys under 6 hours","No, flights are allowed only for journeys above 6 hours.",2570,True,False,True,1.0,1.0
+1500,2,What is the nightly hotel limit when travelling?,160 euros,The nightly hotel limit when travelling is 160 euros per night.,2193,True,False,True,1.0,1.0
+1500,2,What is the minimum password length?,14 characters,The minimum password length is 14 characters.,2193,True,False,True,1.0,1.0
+1500,2,How quickly must a lost laptop be reported?,Within 1 hour,A lost or stolen device must be reported to the security team within 1 hour.,2193,True,False,True,1.0,1.0
+1500,2,How long are customer greenhouse images kept?,18 months,Customer greenhouse images are kept for 18 months and then deleted.,2509,True,False,True,1.0,1.0
+1500,2,How long is the probation period?,6 months,The probation period is 6 months.,2193,True,False,True,1.0,1.0
+1500,2,When do performance reviews happen?,April and October,"Performance reviews take place twice a year, in April and October.",2193,True,False,True,1.0,1.0
+1500,2,What is the coffee machine in Veldhaven called?,Hector,The coffee machine on floor 2 in Veldhaven is named Hector.,1982,True,False,True,1.0,1.0
+1500,2,What discount do non-profit growers get?,"15 percent on hardware, not on Care Plus","Registered non-profit growers receive a 15 percent discount on hardware, but not on Care Plus.",2078,True,False,True,1.0,1.0
+1500,2,How long does delivery of the Harvest H1 take?,10 weeks,Delivery of the Harvest H1 takes 10 weeks.,2078,True,False,True,1.0,1.0
+1500,2,What fee applies when returning a used robot?,A 20 percent restocking fee,A used robot incurs a 20 percent restocking fee when returned.,2078,True,False,True,1.0,1.0
+1500,2,What is the CEO's salary?,,I don't know.,2043,,True,True,0.0,0.0
+1500,2,What is the company's share price?,,I don't know.,1982,,True,True,1.0,1.0
+1500,2,Does Brightleaf offer a dental plan?,,I don't know.,1982,,True,False,0.0,0.0
+1500,2,How much does the Sprout S3 cost?,,I don't know.,2078,,True,False,0.0,1.0
+1500,2,Who is the Chief Financial Officer?,,I don't know.,1982,,True,True,1.0,1.0
+1500,2,What is the office wifi password?,,I don't know.,2193,,True,True,1.0,1.0
+1500,4,Who founded Brightleaf Robotics?,Mira Solberg and Tomas Quell,Brightleaf Robotics was founded by Mira Solberg and Tomas Quell.,4062,True,False,True,1.0,1.0
+1500,4,How many employees did the company have at the end of 2025?,142,The company had 142 employees at the end of 2025.,4554,True,False,True,1.0,1.0
+1500,4,Who is the Head of Operations?,Anika Brandt,Anika Brandt is the Head of Operations.,3746,True,False,True,1.0,1.0
+1500,4,How much does the Sprout S2 cost and how long does its battery last?,"3,900 euros and 14 hours","The Sprout S2 costs 3,900 EUR and its battery lasts 14 hours.",4062,True,False,True,1.0,1.0
+1500,4,Which product has the shortest battery life?,"Pollen P1, 6 hours","The product with the shortest battery life is the Pollen P1, which has a battery life of 6 hours.",4123,True,False,True,1.0,1.0
+1500,4,What is the price of the strawberry picking robot?,"21,500 euros","The price of the strawberry picking robot, Harvest H1, is 21,500 EUR.",4062,True,False,True,1.0,1.0
+1500,4,How long does the Sprout S2 take to charge fully?,95 minutes,The Sprout S2 charges fully in 95 minutes.,4273,True,False,True,1.0,1.0
+1500,4,When should the pollination robot be run?,Between 09:00 and 13:00,"The Pollen P1 should run between 09:00 and 13:00, when pollen is most viable.",4062,True,False,True,1.0,1.0
+1500,4,How fast does the Harvest H1 pick strawberries?,One every 8 seconds,The Harvest H1 picks one strawberry every 8 seconds.,4062,True,False,True,1.0,1.0
+1500,4,What does the Care Plus plan cost and what warranty does it give?,"390 euros per robot per year, 4 year warranty",The Care Plus plan costs 390 euros per robot per year and provides a 4 year warranty.,4273,True,False,True,1.0,1.0
+1500,4,How long are batteries covered?,"1 year or 600 charge cycles, whichever comes first","Batteries are covered for 1 year or 600 charge cycles, whichever comes first.",4273,True,False,True,1.0,1.0
+1500,4,When is customer support available?,"Monday to Friday, 07:00 to 19:00 CET",Customer support is available Monday to Friday from 07:00 to 19:00 Central European Time.,4273,True,False,True,1.0,1.0
+1500,4,How many days per week can employees work remotely?,Up to 3,Employees may work remotely up to 3 days per week.,4554,True,False,True,1.0,1.0
+1500,4,How long is parental leave?,20 weeks fully paid,Parental leave is 20 weeks fully paid.,4273,True,False,True,1.0,1.0
+1500,4,"How many unused annual leave days can be carried over, and when do they expire?","5 days, expiring 31 March","Up to 5 unused annual leave days may be carried into the next year, and they expire on 31 March.",4273,True,False,True,1.0,1.0
+1500,4,What is the yearly learning budget per employee?,"1,200 euros","The yearly learning budget per employee is 1,200 euros.",4554,True,False,True,1.0,1.0
+1500,4,Can I take a flight for a 4 hour journey?,"No, train is required for journeys under 6 hours","No, train travel is required for journeys under 6 hours; flights are allowed only above that.",4273,True,False,True,1.0,1.0
+1500,4,What is the nightly hotel limit when travelling?,160 euros,The nightly hotel limit when travelling is 160 euros per night.,4273,True,False,True,1.0,1.0
+1500,4,What is the minimum password length?,14 characters,The minimum password length is at least 14 characters.,4554,True,False,True,1.0,1.0
+1500,4,How quickly must a lost laptop be reported?,Within 1 hour,A lost or stolen device must be reported to the security team within 1 hour.,4273,True,False,True,1.0,1.0
+1500,4,How long are customer greenhouse images kept?,18 months,Customer greenhouse images are kept for 18 months and then deleted.,4062,True,False,True,1.0,1.0
+1500,4,How long is the probation period?,6 months,The probation period is 6 months.,4273,True,False,True,1.0,1.0
+1500,4,When do performance reviews happen?,April and October,"Performance reviews take place twice a year, in April and October.",4554,True,False,True,1.0,1.0
+1500,4,What is the coffee machine in Veldhaven called?,Hector,The coffee machine on floor 2 in Veldhaven is named Hector.,4062,True,False,True,1.0,1.0
+1500,4,What discount do non-profit growers get?,"15 percent on hardware, not on Care Plus","Registered non-profit growers receive a 15 percent discount on hardware, but not on Care Plus.",4062,True,False,True,1.0,1.0
+1500,4,How long does delivery of the Harvest H1 take?,10 weeks,Delivery of the Harvest H1 takes 10 weeks.,4062,True,False,True,1.0,1.0
+1500,4,What fee applies when returning a used robot?,A 20 percent restocking fee,A used robot incurs a 20 percent restocking fee when returned.,4123,True,False,True,1.0,1.0
+1500,4,What is the CEO's salary?,,I don't know.,4554,,True,False,0.0,0.0
+1500,4,What is the company's share price?,,I don't know.,4554,,True,False,0.0,0.0
+1500,4,Does Brightleaf offer a dental plan?,,I don't know.,4554,,True,False,0.0,0.0
+1500,4,How much does the Sprout S3 cost?,,I don't know.,4062,,True,True,1.0,1.0
+1500,4,Who is the Chief Financial Officer?,,I don't know.,3746,,True,True,1.0,1.0
+1500,4,What is the office wifi password?,,I don't know.,3746,,True,True,1.0,1.0
+1500,8,Who founded Brightleaf Robotics?,Mira Solberg and Tomas Quell,Brightleaf Robotics was founded by Mira Solberg and Tomas Quell.,5190,True,False,True,1.0,1.0
+1500,8,How many employees did the company have at the end of 2025?,142,The company had 142 employees at the end of 2025.,5190,True,False,True,1.0,1.0
+1500,8,Who is the Head of Operations?,Anika Brandt,Anika Brandt is the Head of Operations.,5190,True,False,True,1.0,1.0
+1500,8,How much does the Sprout S2 cost and how long does its battery last?,"3,900 euros and 14 hours","The Sprout S2 costs 3,900 EUR and its battery lasts 14 hours.",5190,True,False,True,1.0,1.0
+1500,8,Which product has the shortest battery life?,"Pollen P1, 6 hours","The product with the shortest battery life is the Pollen P1, which has a battery life of 6 hours.",5190,True,False,True,1.0,1.0
+1500,8,What is the price of the strawberry picking robot?,"21,500 euros","The price of the strawberry picking robot, Harvest H1, is 21,500 euros.",5190,True,False,True,1.0,1.0
+1500,8,How long does the Sprout S2 take to charge fully?,95 minutes,The Sprout S2 charges fully in 95 minutes.,5190,True,False,True,1.0,1.0
+1500,8,When should the pollination robot be run?,Between 09:00 and 13:00,"The Pollen P1 should run between 09:00 and 13:00, when pollen is most viable.",5190,True,False,True,1.0,1.0
+1500,8,How fast does the Harvest H1 pick strawberries?,One every 8 seconds,The Harvest H1 picks one strawberry every 8 seconds.,5190,True,False,True,1.0,1.0
+1500,8,What does the Care Plus plan cost and what warranty does it give?,"390 euros per robot per year, 4 year warranty",The Care Plus plan costs 390 euros per robot per year and provides a 4 year warranty.,5190,True,False,True,1.0,1.0
+1500,8,How long are batteries covered?,"1 year or 600 charge cycles, whichever comes first","Batteries are covered for 1 year or 600 charge cycles, whichever comes first.",5190,True,False,True,1.0,1.0
+1500,8,When is customer support available?,"Monday to Friday, 07:00 to 19:00 CET",Customer support is available Monday to Friday from 07:00 to 19:00 Central European Time.,5190,True,False,True,1.0,1.0
+1500,8,How many days per week can employees work remotely?,Up to 3,Employees may work remotely up to 3 days per week.,5190,True,False,True,1.0,1.0
+1500,8,How long is parental leave?,20 weeks fully paid,Parental leave is 20 weeks fully paid.,5190,True,False,True,1.0,1.0
+1500,8,"How many unused annual leave days can be carried over, and when do they expire?","5 days, expiring 31 March","Up to 5 unused annual leave days may be carried into the next year, and they expire on 31 March.",5190,True,False,True,1.0,1.0
+1500,8,What is the yearly learning budget per employee?,"1,200 euros","The yearly learning budget per employee is 1,200 euros.",5190,True,False,True,1.0,1.0
+1500,8,Can I take a flight for a 4 hour journey?,"No, train is required for journeys under 6 hours","No, train travel is required for journeys under 6 hours; flights are allowed only above that.",5190,True,False,True,1.0,1.0
+1500,8,What is the nightly hotel limit when travelling?,160 euros,The nightly hotel limit when travelling is 160 euros per night.,5190,True,False,True,1.0,1.0
+1500,8,What is the minimum password length?,14 characters,The minimum password length is at least 14 characters.,5190,True,False,True,1.0,1.0
+1500,8,How quickly must a lost laptop be reported?,Within 1 hour,A lost or stolen device must be reported to the security team within 1 hour.,5190,True,False,True,1.0,1.0
+1500,8,How long are customer greenhouse images kept?,18 months,Customer greenhouse images are kept for 18 months and then deleted.,5190,True,False,True,1.0,1.0
+1500,8,How long is the probation period?,6 months,The probation period is 6 months.,5190,True,False,True,1.0,1.0
+1500,8,When do performance reviews happen?,April and October,"Performance reviews take place twice a year, in April and October.",5190,True,False,True,1.0,1.0
+1500,8,What is the coffee machine in Veldhaven called?,Hector,The coffee machine on floor 2 in Veldhaven is named Hector.,5190,True,False,True,1.0,1.0
+1500,8,What discount do non-profit growers get?,"15 percent on hardware, not on Care Plus","Registered non-profit growers receive a 15 percent discount on hardware, but not on Care Plus.",5190,True,False,True,1.0,1.0
+1500,8,How long does delivery of the Harvest H1 take?,10 weeks,Delivery of the Harvest H1 takes 10 weeks.,5190,True,False,True,1.0,1.0
+1500,8,What fee applies when returning a used robot?,A 20 percent restocking fee,A used robot incurs a 20 percent restocking fee when returned.,5190,True,False,True,1.0,1.0
+1500,8,What is the CEO's salary?,,I don't know.,5190,,True,False,0.0,0.0
+1500,8,What is the company's share price?,,I don't know.,5190,,True,False,0.0,0.0
+1500,8,Does Brightleaf offer a dental plan?,,I don't know.,5190,,True,True,1.0,1.0
+1500,8,How much does the Sprout S3 cost?,,I don't know.,5190,,True,True,1.0,1.0
+1500,8,Who is the Chief Financial Officer?,,I don't know.,5190,,True,False,0.0,0.0
+1500,8,What is the office wifi password?,,I don't know.,5190,,True,True,1.0,1.0
